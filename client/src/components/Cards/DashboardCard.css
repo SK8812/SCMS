@@ -1,0 +1,28 @@
+.dashboard-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.dashboard-card:hover{
+    transform: translateY(-5px);
+}
+
+.card-icon{
+    font-size:40px;
+}
+
+.card-content h4{
+    margin:0;
+    color:#777;
+}
+
+.card-content h2{
+    margin-top:8px;
+    font-size:30px;
+}

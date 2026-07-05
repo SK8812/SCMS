@@ -1,0 +1,252 @@
+/* ==========================
+   Complaint List
+========================== */
+
+.complaint-list-container{
+    min-height:100vh;
+    background:#f4f7fc;
+    padding:40px 20px;
+}
+
+.complaint-list-card{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    background:#fff;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+}
+
+.header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+.header h2{
+
+    color:#0d6efd;
+
+    font-weight:700;
+
+}
+
+.new-btn{
+
+    background:#0d6efd;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.new-btn:hover{
+
+    background:#0b5ed7;
+
+    color:white;
+
+}
+
+.loading,
+.empty{
+
+    text-align:center;
+
+    font-size:18px;
+
+    padding:40px;
+
+    color:#666;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+thead{
+
+    background:#0d6efd;
+
+    color:white;
+
+}
+
+th{
+
+    padding:15px;
+
+    text-align:left;
+
+}
+
+td{
+
+    padding:15px;
+
+    border-bottom:1px solid #e5e5e5;
+
+}
+
+tbody tr:hover{
+
+    background:#f8f9fa;
+
+}
+
+.priority{
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    color:white;
+
+}
+
+.priority.low{
+
+    background:#198754;
+
+}
+
+.priority.medium{
+
+    background:#ffc107;
+
+    color:black;
+
+}
+
+.priority.high{
+
+    background:#dc3545;
+
+}
+
+.status{
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    color:white;
+
+    font-size:13px;
+
+}
+
+.status.pending{
+
+    background:#6c757d;
+
+}
+
+.status.assigned{
+
+    background:#0d6efd;
+
+}
+
+.status.in-progress{
+
+    background:#fd7e14;
+
+}
+
+.status.resolved{
+
+    background:#198754;
+
+}
+
+.status.rejected{
+
+    background:#dc3545;
+
+}
+
+.view-btn{
+
+    background:#0d6efd;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:8px 15px;
+
+    border-radius:6px;
+
+}
+
+.view-btn:hover{
+
+    background:#084298;
+
+    color:white;
+
+}
+
+@media(max-width:900px){
+
+table{
+
+display:block;
+
+overflow-x:auto;
+
+white-space:nowrap;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.header{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.complaint-list-card{
+
+padding:20px;
+
+}
+
+}

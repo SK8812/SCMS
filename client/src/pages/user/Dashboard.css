@@ -1,0 +1,33 @@
+.dashboard-content{
+
+    display:grid;
+
+    grid-template-columns:1.3fr 1fr;
+
+    gap:25px;
+
+    margin-top:30px;
+
+}
+
+.left-panel{
+
+    width:100%;
+
+}
+
+.right-panel{
+
+    width:100%;
+
+}
+
+@media(max-width:992px){
+
+.dashboard-content{
+
+grid-template-columns:1fr;
+
+}
+
+}

@@ -1,0 +1,93 @@
+.recent-card{
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+}
+
+.recent-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.view-all{
+
+    text-decoration:none;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+}
+
+.complaint-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 0;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.complaint-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.status{
+
+    padding:6px 14px;
+
+    border-radius:30px;
+
+    color:#fff;
+
+    font-size:13px;
+
+}
+
+.status.pending{
+
+    background:#ff9800;
+
+}
+
+.status.assigned{
+
+    background:#2196f3;
+
+}
+
+.status.resolved{
+
+    background:#4caf50;
+
+}
+
+.empty{
+
+    text-align:center;
+
+    color:#777;
+
+    padding:30px;
+
+}

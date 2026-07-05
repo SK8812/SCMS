@@ -1,0 +1,385 @@
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    135deg,
+    #0f172a 0%,
+    #1e3a8a 35%,
+    #2563eb 70%,
+    #3b82f6 100%
+  );
+
+  padding: 70px 8%;
+}
+
+/* Background Overlay */
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+      radial-gradient(circle at top left,
+      rgba(255,255,255,0.18),
+      transparent 35%),
+
+      radial-gradient(circle at bottom right,
+      rgba(255,255,255,0.12),
+      transparent 40%);
+
+  z-index: 0;
+}
+
+/* ===========================
+   HERO CONTENT
+=========================== */
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1400px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 80px;
+}
+
+/* ===========================
+   LEFT SIDE
+=========================== */
+
+.hero-left {
+  flex: 1;
+  color: white;
+}
+
+.hero-left h1 {
+  font-size: 4rem;
+  line-height: 1.15;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.hero-left span {
+  color: #7dd3fc;
+}
+
+.hero-left p {
+  font-size: 1.2rem;
+  line-height: 1.9;
+  max-width: 600px;
+  color: rgba(255,255,255,0.88);
+  margin-bottom: 40px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+
+  text-decoration: none;
+
+  padding: 15px 35px;
+
+  border-radius: 50px;
+
+  font-weight: 600;
+
+  transition: .35s;
+}
+
+.primary-btn {
+
+  background: white;
+
+  color: #2563eb;
+}
+
+.primary-btn:hover {
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+.secondary-btn {
+
+  border: 2px solid white;
+
+  color: white;
+}
+
+.secondary-btn:hover {
+
+  background: white;
+
+  color: #2563eb;
+
+  transform: translateY(-4px);
+}
+
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.hero-right {
+
+  width: 360px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 25px;
+}
+
+/* ===========================
+   LOGIN CARDS
+=========================== */
+
+.login-card {
+
+  background: rgba(255,255,255,0.14);
+
+  border: 1px solid rgba(255,255,255,0.20);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  color: white;
+
+  transition: .4s;
+
+  box-shadow: 0 12px 40px rgba(0,0,0,.18);
+}
+
+.login-card:hover {
+
+  transform: translateY(-8px);
+
+  background: rgba(255,255,255,0.22);
+
+  box-shadow: 0 18px 45px rgba(0,0,0,.30);
+}
+
+.login-card h2 {
+
+  font-size: 1.6rem;
+
+  margin-bottom: 12px;
+
+  font-weight: 700;
+}
+
+.login-card p {
+
+  color: rgba(255,255,255,.85);
+
+  line-height: 1.7;
+
+  margin-bottom: 22px;
+}
+
+.login-card button {
+
+  width: 100%;
+
+  border: none;
+
+  outline: none;
+
+  padding: 14px;
+
+  border-radius: 10px;
+
+  background: white;
+
+  color: #2563eb;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: .3s;
+}
+
+.login-card button:hover {
+
+  background: #dbeafe;
+
+  transform: scale(1.03);
+}
+
+/* ===========================
+   CARD ACCENT COLORS
+=========================== */
+
+.user-card {
+  border-left: 5px solid #22c55e;
+}
+
+.admin-card {
+  border-left: 5px solid #f97316;
+}
+
+.register-card {
+  border-left: 5px solid #06b6d4;
+}
+
+/* ===========================
+   FLOATING ANIMATION
+=========================== */
+
+.login-card:nth-child(1) {
+  animation: floatCard 4s ease-in-out infinite;
+}
+
+.login-card:nth-child(2) {
+  animation: floatCard 5s ease-in-out infinite;
+}
+
+.login-card:nth-child(3) {
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+@keyframes floatCard {
+
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:1100px){
+
+.hero-content{
+
+flex-direction:column;
+
+text-align:center;
+
+gap:60px;
+
+}
+
+.hero-left p{
+
+margin:auto;
+
+margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+.hero-right{
+
+width:100%;
+
+max-width:500px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero{
+
+padding:50px 20px;
+
+}
+
+.hero-left h1{
+
+font-size:2.7rem;
+
+}
+
+.hero-left p{
+
+font-size:1rem;
+
+}
+
+.hero-right{
+
+max-width:100%;
+
+}
+
+.login-card{
+
+padding:24px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero-left h1{
+
+font-size:2.2rem;
+
+}
+
+.primary-btn,
+.secondary-btn{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+}
